@@ -1,0 +1,80 @@
+body 
+{
+    background-color: #f0f0f0;    /* Dando cor a fundo do body*/
+    font-family: Arial, sans-serif;  /*Alterando a fonte do texto*/
+    margin: 0;             /*Removendo a margem do body*/
+    padding: 20px; /*dando espaçamento ao body*/
+}
+h1 {
+  animation: aparecer 2s ease;    /*Aplicando animação ao h1 de aparecer ao abrir o site */
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+}
+
+@keyframes aparecer {  /*Complementando a animação*/
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+ 
+}
+ul{
+   display: flex; /*Exibindo os itens da lista em linha*/
+   list-style: none; /*Removendo os marcadores da lista*/
+   justify-content: center; /*Centralizando os itens da lista*/
+   gap: 10px; /*Adicionando espaçamento entre os itens da lista*/
+   text-align: center; /*Centralizando o texto dentro dos itens da lista*/
+    
+    }
+    
+
+li {
+   background-color: #0056b3; /*Dando cor de fundo aos itens da lista*/
+    color: white;
+    padding: 10px 20px;   /*Adicionando espaçamento direta/esquerda baixo/cima do texto*/
+    border-radius: 5px;  /*Aredondar as bordas*/
+    cursor: pointer; /*Ao passar o cursor por cirma altera para o "cursor de clique"*/
+    transition: background-color 0.3s ease; /*Adicionando transição para o efeito de hover*/
+}
+
+li:hover {
+    background-color: #cbced1;
+}
+
+a{
+    text-decoration: none; /*Tira a linha em baixo da ancora com se fosse um link normal*/
+    color: black;
+}
+
+.Carrinho {
+  text-align: center; 
+  margin-top: 20px; /*Aplicando margem no topo da tag*/
+}
+
+.btn-emprestar { /*O ponto e um seletor de class, para puxar alguma class aplicada la no html*/
+  background-color: black;
+  color: white; /*Dar cor ao texto*/
+  padding: 10px 20px;
+  border: none; /*Retirando a borda do botão*/
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn-emprestar:hover {
+  background-color: #333;
+}
+footer{
+    position: fixed; /*Está definindo uma posição fixa*/
+    bottom: 0; /*Deixa grudado com o fundo da tela*/  /*Se fosse "bottom:50px" ficaria 50 px acima da parte inferior da tela */
+    width: 100%; /*Define a largura do footer então 100% de largura */
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+}
